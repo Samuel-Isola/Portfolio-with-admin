@@ -1,0 +1,12 @@
+.env
+.env.*
+!.env.example
+*.service-account.json
+
+dist/
+.kit-publish.json
+node_modules/
+.wrangler/
+.netlify/
+
+.site/

@@ -1,0 +1,65 @@
+[
+ {
+  "id": "meta-ads-listicle",
+  "title": "5 reasons Meta ads don't convert for Shopify stores",
+  "summary": "It's rarely the ad. It's what happens in the three seconds after someone clicks.",
+  "minutes": 4,
+  "images": [
+   {
+    "w": 1000,
+    "h": 667,
+    "alt": "A dashboard showing user metrics",
+    "focus": null,
+    "src": "/public/images/field-notes/meta-ads/hero.webp"
+   }
+  ],
+  "lead": "It's rarely the ad itself. It's what happens in the three seconds after someone clicks, and most Shopify stores lose that moment without realising it.",
+  "body": "",
+  "byHand": true,
+  "slug": "meta-ads-listicle",
+  "trackId": "meta_ads",
+  "description": "It's rarely the ad. It's what happens in the three seconds after someone clicks. Here's where most Shopify stores lose the sale, and how to fix it."
+ },
+ {
+  "id": "headline-skimming-research",
+  "title": "Do visitors actually read your headline, or just skim it?",
+  "summary": "What the research says about how people read the web, and how fast a page has to earn trust.",
+  "minutes": 7,
+  "images": [
+   {
+    "w": 1000,
+    "h": 667,
+    "alt": "Close-up of a person's face lit by a phone screen, glancing away",
+    "focus": null,
+    "src": "/public/images/field-notes/headline-skimming/hero.webp"
+   }
+  ],
+  "lead": "Research on how people actually read the web, and what it means for how fast a page has to earn someone's trust.",
+  "body": "",
+  "byHand": true,
+  "slug": "headline-skimming-research",
+  "trackId": "headline",
+  "description": "People don't read pages, they scan them. Here's what the research says about headline skimming, and what it means for how fast a page has to earn trust."
+ },
+ {
+  "id": "software-solutes-teardown",
+  "title": "Get monetized, the right way? A teardown of a “100% organic” sales chat",
+  "summary": "One real ad-to-DM conversation with a YouTube growth service, audited end to end: where trust broke, and why.",
+  "minutes": 7,
+  "images": [
+   {
+    "w": 720,
+    "h": 1280,
+    "alt": "Instagram ad for a YouTube growth service promising 1K subscribers and 4K watch hours, labelled 100% organic, safe and secure, and safe for YouTube policy",
+    "focus": null,
+    "src": "/public/images/field-notes/software-solutes/hero-ad.webp"
+   }
+  ],
+  "lead": "One real ad-to-DM sales conversation with a YouTube growth service, audited end to end — what happened when “100% organic” got asked how the process actually works.",
+  "body": "",
+  "byHand": true,
+  "slug": "software-solutes-teardown",
+  "trackId": "solutes",
+  "description": "A real ad-to-DM sales conversation with a “100% organic” YouTube growth service, picked apart end to end: where trust broke, and why."
+ }
+]

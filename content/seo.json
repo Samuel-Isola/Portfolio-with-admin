@@ -1,0 +1,36 @@
+{
+ "pages": {
+  "home": {
+   "lang": "en-NG",
+   "siteName": "The Trust Researcher",
+   "title": "Landing page audits that find why visitors don't enquire",
+   "description": "Getting visitors but few enquiries? Samuel Isola audits your page for free, finds where visitors stop trusting it, then rebuilds it. In Nigeria and abroad.",
+   "keywords": [],
+   "url": "https://samuelisola.netlify.app/",
+   "image": "https://samuelisola.netlify.app/public/images/og-home.jpg",
+   "imageAlt": "The Trust Researcher: landing page audits by Samuel Isola",
+   "favicon": {
+    "png32": "https://samuelisola.netlify.app/public/favicons/icon-512.png",
+    "png192": "https://samuelisola.netlify.app/public/favicons/icon-512.png",
+    "apple": "https://samuelisola.netlify.app/public/favicons/icon-512.png"
+   },
+   "color": "#C5A048"
+  },
+  "notes": {
+   "lang": "en-NG",
+   "siteName": "The Trust Researcher",
+   "title": "Field notes on why visitors hesitate | The Trust Researcher",
+   "description": "Short research notes on why visitors hesitate before they trust a business, from the notebook behind The Trust Researcher's landing pages.",
+   "keywords": [],
+   "url": "https://samuelisola.netlify.app/",
+   "image": "https://samuelisola.netlify.app/public/images/og-home.jpg",
+   "imageAlt": "The Trust Researcher: landing page audits by Samuel Isola",
+   "favicon": {
+    "png32": "https://samuelisola.netlify.app/public/favicons/icon-512.png",
+    "png192": "https://samuelisola.netlify.app/public/favicons/icon-512.png",
+    "apple": "https://samuelisola.netlify.app/public/favicons/icon-512.png"
+   },
+   "color": "#C5A048"
+  }
+ }
+}

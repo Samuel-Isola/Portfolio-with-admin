@@ -1,0 +1,30 @@
+{
+ "site": {
+  "title": "The Trust Researcher",
+  "description": "",
+  "sameEverywhere": false,
+  "keywords": []
+ },
+ "images": {
+  "favicon": {
+   "src": "/public/favicons/icon-512.png",
+   "w": 512,
+   "h": 512,
+   "alt": "The Trust Researcher icon"
+  },
+  "share": {
+   "src": "/public/images/og-home.jpg",
+   "w": 1200,
+   "h": 630,
+   "alt": "The Trust Researcher: landing page audits by Samuel Isola"
+  }
+ },
+ "p_home": {
+  "title": "Landing page audits that find why visitors don't enquire",
+  "description": "Getting visitors but few enquiries? Samuel Isola audits your page for free, finds where visitors stop trusting it, then rebuilds it. In Nigeria and abroad."
+ },
+ "p_notes": {
+  "title": "Field notes on why visitors hesitate | The Trust Researcher",
+  "description": "Short research notes on why visitors hesitate before they trust a business, from the notebook behind The Trust Researcher's landing pages."
+ }
+}

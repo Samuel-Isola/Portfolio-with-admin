@@ -1,0 +1,9 @@
+name = "site-scheduler"
+main = "scheduler.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+FIREBASE_PROJECT_ID = ""
+
+[triggers]
+crons = ["*/10 * * * *"]

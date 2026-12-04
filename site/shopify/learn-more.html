@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Why a hand-coded page beats a page-builder app | The Trust Researcher</title>
+	<meta name="description" content="The full reasoning behind the $25 Shopify landing page: what breaks inside builder apps, how this is built instead, and why the price is this low right now.">
+	<link rel="canonical" href="https://samuelisola.netlify.app/shopify/learn-more.html">
+	<meta name="theme-color" content="#f8efde">
+	<link rel="icon" href="../favicon.ico" sizes="48x48">
+	<link rel="icon" type="image/png" sizes="32x32" href="../public/favicons/favicon-32.png">
+	<link rel="apple-touch-icon" href="../public/favicons/apple-touch-icon.png">
+	<meta property="og:site_name" content="The Trust Researcher">
+	<meta property="og:type" content="website">
+	<meta property="og:url" content="https://samuelisola.netlify.app/shopify/learn-more.html">
+	<meta property="og:title" content="Why a hand-coded page beats a page-builder app | The Trust Researcher">
+	<meta property="og:description" content="The full reasoning behind the $25 Shopify landing page: what breaks inside builder apps, how this is built instead, and why the price is this low right now.">
+	<meta property="og:image" content="https://samuelisola.netlify.app/public/images/og-home.jpg">
+	<meta property="og:image:alt" content="The Trust Researcher: landing page audits by Samuel Isola">
+	<meta name="twitter:card" content="summary_large_image">
+	<link rel="preload" href="../src/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="preload" href="../src/fonts/fraunces.woff2" as="font" type="font/woff2" crossorigin>
+	<link rel="stylesheet" href="../src/styles/style.css">
+	<script src="../src/scripts/consent.js" defer></script>
+	<script src="../src/scripts/main.js" defer></script>
+</head>
+<body data-page-type="offer">
+	<a class="skip-link" href="#main">Skip to content</a>
+	<header class="site-header">
+		<div class="wrap site-header__inner">
+			<a class="brand" href="../index.html" aria-label="The Trust Researcher, home">
+				<span class="brand__mark" aria-hidden="true">SI</span>
+				<span class="brand__text">
+					<span class="brand__name">The <em>Trust</em> Researcher</span>
+					<span class="brand__by">Samuel Isola</span>
+				</span>
+			</a>
+			<a class="btn btn--primary btn--sm" href="https://wa.me/2349115589440?text=Hi%20Samuel%2C%20I%27d%20like%20the%20%2425%20landing%20page%20for%20my%20Shopify%20store.%20My%20store%20link%3A%20" target="_blank" rel="noopener" data-cta="offer_header" data-cta-type="whatsapp">Get my $25 page</a>
+		</div>
+	</header>
+
+	<main id="main">
+		<section class="page-hero">
+			<div class="wrap">
+				<nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="../index.html">Home</a></li><li><a href="index.html">$25 landing page</a></li><li aria-current="page">The full reasoning</li></ol></nav>
+				<p class="eyebrow" style="margin-top:1.5rem">The full reasoning</p>
+				<h1>Why a hand-coded page beats a page-builder app, and why it's still just $25</h1>
+				<p class="lead">The short version is on the <a href="index.html">main page</a>. Here's what actually breaks inside builder apps, how I build instead, and why the price is this low right now.</p>
+				<div class="hero__cta" style="margin-top:1.5rem"><a class="btn btn--primary" href="https://wa.me/2349115589440?text=Hi%20Samuel%2C%20I%27d%20like%20the%20%2425%20landing%20page%20for%20my%20Shopify%20store.%20My%20store%20link%3A%20" target="_blank" rel="noopener" data-cta="offer_learn_top" data-cta-type="whatsapp"><span class="ico ico--chat" aria-hidden="true"></span> Message me on WhatsApp</a></div>
+			</div>
+		</section>
+
+		<div class="section" style="padding-top:clamp(2rem,4vw,3rem)">
+			<div class="wrap wrap--narrow prose">
+				<h2>What goes wrong inside a page-builder app</h2>
+				<p>This isn't a knock on Shopify's app ecosystem in general. It's about what happens when a page-builder app becomes the foundation for your ad landing pages.</p>
+				<h3>The editor lies to you</h3>
+				<p>Builders render your layout in their own dashboard, with different rendering logic from your live storefront. A layout that looks pixel-perfect while you build it can break, overlap or misalign once it's published, because you were previewing an approximation, not the real thing.</p>
+				<h3>Uninstalling doesn't mean it's gone</h3>
+				<p>Even Shopify's cleaner Theme App Extension system doesn't fully solve this. When a builder app is removed, scripts it injected into your theme can stay behind: invisible, but still running, still requesting resources, still slowing your store down long after the app is history.</p>
+				<h3>Your theme and the app were never designed to agree</h3>
+				<p>Builder elements bring their own typography, spacing and colour logic. Unless every value is manually overridden, they clash with the rest of the store, which is why so many landing pages look bolted on.</p>
+				<h3>Stability isn't guaranteed, even for native blocks</h3>
+				<p>App Blocks are Shopify's more modern, theme-native approach, but CDN caching and asset build quirks can still make blocks randomly stop rendering on specific templates while they work fine elsewhere.</p>
+				<h3>The real cost is never the sticker price</h3>
+				<p>A base builder plan covers the editor. Bundle apps, review widgets and countdown timers are usually separate line items, so the advertised starting price rarely reflects what a merchant pays once the page needs to convert.</p>
+
+				<h2>The approach: no builder, no framework, no dependencies</h2>
+				<p>The page I build for your store is hand-written: semantic HTML, CSS-first interactions, and JavaScript only where nothing else will do (usually nowhere at all). That's not a stylistic preference. It removes every failure mode above by construction:</p>
+				<ul class="ticks" role="list">
+					<li><span>Nothing to uninstall means nothing gets left behind.</span></li>
+					<li><span>No external app means nothing to fight your theme's styles.</span></li>
+					<li><span>No visual-editor abstraction means what you preview is what ships.</span></li>
+					<li><span>A fluid, mobile-first layout holds up across screen sizes without a patch job.</span></li>
+					<li><span>Technical SEO basics, such as metadata and structured page data, are included by default.</span></li>
+				</ul>
+				<div class="callout">
+					<p>On speed specifically: builder apps commonly add hundreds of kilobytes of extra JavaScript to render things a hand-coded page does with a few lines of CSS. That weight has a direct, measurable cost on mobile load time, which is where most ad traffic lands.</p>
+				</div>
+
+				<h2>Why this won't stay $25</h2>
+				<p>$25 is a launch rate, not a permanent one. This is a new offer for Shopify stores, so there's no Shopify-specific portfolio yet, and the fastest, most honest way to build one is to price the entry point low enough that saying yes is an easy decision.</p>
+				<p>That's also why payment works differently here: <strong>you pay after you're satisfied with the result, not before.</strong> The rate is capped at the first 7 stores. After that, the price reflects what the work actually takes.</p>
+
+				<h2>Who's building this</h2>
+				<div class="about" style="margin-top:1rem">
+					<div class="about__mark" aria-hidden="true">SI</div>
+					<div>
+						<p>I'm Samuel Isola, a front-end developer and conversion researcher who studies why visitors hesitate to trust a business, and builds that research into every page.</p>
+						<p>You can see the rest of my work on the <a href="../index.html#work">homepage</a>, including <a href="../projects/dhd-community.html">DHD Community</a>, <a href="../projects/teenage-mothers-matters.html">Teenage Mothers Matters</a> and <a href="../projects/st-rina-creamery.html">St. Rina Creamery</a>.</p>
+					</div>
+				</div>
+			</div>
+
+			<div class="wrap wrap--narrow" style="margin-top:clamp(2.5rem,5vw,4rem)">
+				<div class="section-head"><p class="eyebrow">A few more questions</p><h2>Before you message</h2></div>
+<div class="faq">
+	<details><summary>Why not just use a page-builder app if it's faster to set up?</summary><div class="faq__a"><p>It's faster to start, not faster to finish. The time you save is spent later debugging editor-versus-live mismatches, untangling leftover scripts, or paying for bundle apps that weren't in the original budget.</p></div></details>
+	<details><summary>What happens if I'm not satisfied?</summary><div class="faq__a"><p>You get 5 rounds of revisions, and you only pay once you're satisfied.</p></div></details>
+	<details><summary>Do I need any technical knowledge?</summary><div class="faq__a"><p>No. You send the store link and offer details, and the page comes back as a link ready to plug into your ad campaign.</p></div></details>
+	<details><summary>What if my store outgrows a single static page?</summary><div class="faq__a"><p>Tell me when you get there. That's a different, more involved conversation, and it's better to have it once you actually need it than to build for a hypothetical.</p></div></details>
+	<details><summary>Is $25 really the full price?</summary><div class="faq__a"><p>$25 covers the landing page, the thank-you page and basic SEO. For extras like CRM or analytics integration, <a class="text-link" href="mailto:samuel.landingpage@gmail.com?subject=Landing%20page%20for%20my%20Shopify%20store" data-cta="offer_learn_extras" data-cta-type="email">email me</a> for a quote. Extras are priced under $50.</p></div></details>
+</div>
+				<div style="margin-top:clamp(2.5rem,5vw,4rem)">
+			<section class="cta-band" aria-labelledby="band-title">
+				<h2 id="band-title">Still deciding? That's what this page was for.</h2>
+				<p>When you're ready, message me your store link and what you're advertising. Launch rate: first 7 stores only.</p>
+				<a class="btn btn--primary" href="https://wa.me/2349115589440?text=Hi%20Samuel%2C%20I%27d%20like%20the%20%2425%20landing%20page%20for%20my%20Shopify%20store.%20My%20store%20link%3A%20" target="_blank" rel="noopener" data-cta="offer_learn_band" data-cta-type="whatsapp"><span class="ico ico--chat" aria-hidden="true"></span> Get my $25 page on WhatsApp</a>
+			</section>
+
+				</div>
+			</div>
+		</div>
+	</main>
+	<footer class="site-footer">
+		<div class="wrap">
+			<div class="site-footer__top">
+				<div>
+					<a class="brand" href="../index.html">
+						<span class="brand__mark" aria-hidden="true">SI</span>
+						<span class="brand__text"><span class="brand__name">The <em>Trust</em> Researcher</span></span>
+					</a>
+					<p class="footer-tagline">Research never ends.<br>Only better questions begin.</p>
+					<div class="social">
+						<a href="https://x.com/IsolaSamue90089" aria-label="Samuel on X" target="_blank" rel="noopener" data-cta="footer_x" data-cta-type="social"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg></a>
+						<a href="https://www.instagram.com/isolasamuel.developer" aria-label="Samuel on Instagram" target="_blank" rel="noopener" data-cta="footer_instagram" data-cta-type="social"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><circle cx="17.5" cy="6.5" r="1.5"/></svg></a>
+						<a href="https://www.linkedin.com/in/samuel-isola" aria-label="Samuel on LinkedIn" target="_blank" rel="noopener" data-cta="footer_linkedin" data-cta-type="social"><svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M20.5 2h-17A1.5 1.5 0 002 3.5v17A1.5 1.5 0 003.5 22h17a1.5 1.5 0 001.5-1.5v-17A1.5 1.5 0 0020.5 2zM8 19H5v-9h3zM6.5 8.25A1.75 1.75 0 118.3 6.5a1.78 1.78 0 01-1.8 1.75zM19 19h-3v-4.74c0-1.42-.6-1.93-1.38-1.93A1.74 1.74 0 0013 14.19a.66.66 0 000 .14V19h-3v-9h2.9v1.3a3.11 3.11 0 012.7-1.4c1.55 0 3.36.86 3.36 3.66z"/></svg></a>
+					</div>
+				</div>
+				<nav aria-label="Explore">
+					<h2>Explore</h2>
+					<ul>
+						<li><a href="../index.html#work">Case studies</a></li>
+						<li><a href="../trust_studies/index.html">Field notes</a></li>
+						<li><a href="../shopify/index.html">$25 Shopify landing pages</a></li>
+						<li><a href="../index.html#about">About me</a></li>
+					</ul>
+				</nav>
+				<div>
+					<h2>Get in touch</h2>
+					<ul>
+						<li><a href="../index.html#audit">Free page audit</a></li>
+						<li><a href="https://wa.me/2349115589440?text=Hi%20Samuel%2C%20I%27d%20like%20a%20free%20audit%20of%20my%20page.%20Here%27s%20the%20link%3A%20" target="_blank" rel="noopener" data-cta="footer_whatsapp" data-cta-type="whatsapp">WhatsApp</a></li>
+						<li><a href="mailto:isolasamuel.developer@gmail.com" data-cta="footer_email" data-cta-type="email">isolasamuel.developer@gmail.com</a></li>
+						<li><a href="../public/files/The%20Trust%20Researcher%20-%20Samuel%20Isola_cv.pdf" download data-cta="footer_cv" data-cta-type="cv">Download my CV</a></li>
+					</ul>
+				</div>
+			</div>
+			<div class="site-footer__base cluster">
+				<span>&copy; <span class="js-year">2026</span> Samuel Isola · Ilorin, Nigeria</span>
+				<a href="../privacy.html">Privacy</a>
+				<button type="button" class="linklike" data-consent-open>Cookie settings</button>
+			</div>
+		</div>
+	</footer>
+</body>
+</html>

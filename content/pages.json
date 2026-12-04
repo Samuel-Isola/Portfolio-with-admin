@@ -1,0 +1,132 @@
+{
+ "home": {
+  "hero": {
+   "eyebrow": "Landing pages for businesses in Nigeria and abroad",
+   "title": "Getting visitors but *few enquiries*? I find out why.",
+   "lead": "I'm Samuel, a front-end developer who studies where visitors stop trusting a page, then rebuilds it to win them back.",
+   "bullets": [
+    {
+     "lead": "A free written audit within 48 hours:",
+     "text": "the 3 things most likely costing you enquiries, and how I'd fix each."
+    },
+    {
+     "lead": "Fast pages in clean code:",
+     "text": "mobile Lighthouse performance of 96 to 100 on three of my five client pages."
+    },
+    {
+     "lead": "Built for how your customers reach you:",
+     "text": "WhatsApp, a form, or both."
+    }
+   ],
+   "button": "Get my free audit",
+   "reassure": "No obligation. I reply within 48 hours (WAT)."
+  },
+  "problem": {
+   "title": "Visitors don't leave because your page is ugly. They leave because they *hesitate*.",
+   "lead": "Most pages lose people in the first few seconds. The cause is almost always one of three kinds of doubt.",
+   "cards": [
+    {
+     "title": "They can't tell what you do",
+     "text": "Visitors skim. Nielsen Norman Group found people read about 20% of the words on an average page, so the headline has to answer “is this for me?” before anything else."
+    },
+    {
+     "title": "Nothing shows you're real",
+     "text": "No face, no reviews, no address near the button. A stranger has no reason to believe you yet, so they wait, then leave."
+    },
+    {
+     "title": "The next step feels heavy",
+     "text": "A long form, a vague “Submit” button, or contact details buried in the footer leave people unsure what happens next."
+    }
+   ],
+   "linkLabel": "Read the research on headline skimming"
+  },
+  "how": {
+   "title": "Observe. Explain. *Reduce.*",
+   "lead": "I don't guess what's wrong with a page. I look at what real visitors do, work out why, then change only what the evidence points at.",
+   "steps": [
+    {
+     "title": "Observe",
+     "text": "I study how people behave on your page: recordings, click maps and scroll depth where you have them, and a careful read of the page as a first-time visitor sees it."
+    },
+    {
+     "title": "Explain",
+     "text": "I connect what visitors do to why they hesitate: something unclear, unproven or risky. Every finding comes with a plain-language reason."
+    },
+    {
+     "title": "Reduce",
+     "text": "I rebuild the page so each section answers a doubt before the visitor has to ask it, one change at a time, so you can see what worked."
+    }
+   ],
+   "pull": "“Trust isn't added. It's uncovered by removing uncertainty.”"
+  },
+  "work": {
+   "title": "Five client pages: the problem, what I built, and *what happened*",
+   "lead": "I only show numbers I can back up. Where there isn't enough traffic yet to judge conversion, the case study says so.",
+   "ctaTitle": "Send me your link and I'll tell you what I'd fix first.",
+   "ctaText": "A free written audit, within 48 hours. No obligation."
+  },
+  "notes": {
+   "title": "Short research notes on why visitors *hesitate*"
+  },
+  "about": {
+   "title": "Hi, I'm Samuel.",
+   "first": "I'm a front-end developer and conversion researcher based in Ilorin, Nigeria. I study why visitors hesitate to trust a business, then build pages that remove the doubt, in clean, fast, hand-written code.",
+   "second": "I work remotely with businesses in Nigeria and abroad: local shops, campus businesses, community projects and Shopify stores."
+  },
+  "faq": {
+   "title": "Before you send a link",
+   "items": [
+    {
+     "q": "What do I get in the free audit?",
+     "a": "A short written review of your page: the three things most likely costing you enquiries, why I think so, and how I'd fix each one. It's yours to keep, whether or not we work together."
+    },
+    {
+     "q": "How long does it take?",
+     "a": "You'll have it within 48 hours (West Africa Time, UTC+1). All I need is a link to your page."
+    },
+    {
+     "q": "How much does it cost, and what happens after?",
+     "a": "The audit is free. If you want me to fix or build something, I quote it for your specific page after the audit, so you know the price before any work starts. No price list, no pressure."
+    },
+    {
+     "q": "Do you work with businesses outside Nigeria?",
+     "a": "Yes. I work remotely with businesses in Nigeria and abroad, over WhatsApp or email. Everything is written down, so time zones don't get in the way."
+    },
+    {
+     "q": "Do you only build for Shopify?",
+     "a": "No. Most of my work so far is hand-coded landing pages for local businesses and community projects. I also build [$25 single pages for new Shopify stores](shopify/index.html)."
+    },
+    {
+     "q": "Do you track me on this site?",
+     "a": "Only if you say yes. Analytics stays off until you accept the notice, and I never record what you type into forms. Details are in the [privacy notice](privacy.html)."
+    }
+   ]
+  },
+  "audit": {
+   "title": "Send me your page. I'll tell you what I'd *fix first*.",
+   "lead": "Share a link and what you want more of. Within 48 hours (WAT) you'll get a short written review.",
+   "checks": [
+    {
+     "text": "The 3 things most likely costing you enquiries"
+    },
+    {
+     "text": "Why I think so, in plain language"
+    },
+    {
+     "text": "How I'd fix each one, in order of impact"
+    },
+    {
+     "text": "No obligation, and no sales call unless you ask for one"
+    }
+   ],
+   "hint": "I'll only use your details to send your audit and reply to you. No newsletter.",
+   "whatsappText": "Hi Samuel, I'd like a free audit of my page. Here's the link: "
+  }
+ },
+ "notes": {
+  "top": {
+   "title": "Every hesitation leaves *evidence*.",
+   "lead": "Short research notes on where visitors stop trusting a page, and why. Each one starts from a real question, and says plainly what the evidence does and doesn't show."
+  }
+ }
+}
