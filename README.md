@@ -1,5 +1,6 @@
 # The Trust Researcher
 
+#To use the admin kit for client or whatever reason, please contact me at samuel.landingpage@gmail.com. Any form of use or transfer without my permission will be treated as intellectual theft
 The portfolio at `samuelisola.netlify.app`, with the site kit's admin added so the home page, the case studies, the field notes and the reviews can be managed at `/admin/`. The kit is a Firebase + Cloudinary setup with a tiered admin. This copy is set up for the portfolio on the Pro plan.
 
 Start with [docs/PORTFOLIO.md](docs/PORTFOLIO.md) for how it works and the one-time setup.
